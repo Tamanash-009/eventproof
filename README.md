@@ -6,6 +6,8 @@
 
 <p align="center"><img alt="Version 1.0" src="https://img.shields.io/badge/version-1.0-244f48"><img alt="No runtime dependencies" src="https://img.shields.io/badge/runtime_dependencies-0-244f48"><img alt="Node.js tests" src="https://img.shields.io/badge/unit_tests-14_passed-305b33"></p>
 
+**[Open the live demo →](https://eventproof-phi.vercel.app/)** · No account required.
+
 ## Product overview
 
 Organizing an event and proving its outcomes are different jobs. EventProof helps an organizer collect aggregate attendance and evidence references, explicitly mark missing or withheld evidence, and generate a transparent post-event report without importing a personal attendee roster.

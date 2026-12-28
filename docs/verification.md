@@ -14,6 +14,8 @@ Date: 29 December 2026 (India local time).
 - No runtime page errors reported by the browser test.
 - Desktop, mobile and report images in this directory were captured in the executing browser, not mockups.
 
+- Public production URL https://eventproof-phi.vercel.app/ returned HTTP 200 to an unauthenticated request, with the intended Content Security Policy and manifest. Cloud browser opened the fictional ledger, then verified its report preview and withheld-media redaction.
+
 ## Not independently tested
 
-Physical Android/iOS installation or standalone launch, all devices/browser engines, screen-reader/manual keyboard audit, printer/PDF driver output, signed-out public production deployment. No third-party identity, consent verification or evidence authenticity is provided. All observed event data was synthetic.
+Physical Android/iOS installation or standalone launch, all devices/browser engines, screen-reader/manual keyboard audit, printer/PDF driver output. No third-party identity, consent verification or evidence authenticity is provided. All observed event data was synthetic.
