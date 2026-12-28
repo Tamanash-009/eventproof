@@ -1,0 +1,16 @@
+{
+  "name": "eventproof",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A private-by-default event evidence ledger with consent-aware reporting.",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "test": "node --test tests/model.test.mjs",
+    "build": "node build.mjs",
+    "test:browser": "node tests/browser.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

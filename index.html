@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172f2e">
+<meta name="description" content="A private event evidence workbench. Capture what happened, respect consent, and export a transparent report.">
+<title>EventProof — Evidence workbench</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<div class="splash" id="splash" aria-live="polite"><img src="assets/mark.svg" alt="" width="60" height="60"><span class="splash-brand">EventProof<span>.</span></span><p>Preparing your local workspace</p></div>
+<noscript><p class="error nojs">EventProof needs JavaScript to store and export your local evidence. Please enable JavaScript, then reload.</p></noscript>
+<div class="shell">
+ <aside id="sidebar" class="sidebar">
+  <a href="#overview" class="brand" aria-label="EventProof overview"><img src="assets/mark.svg" alt="" width="40" height="40"><span>EventProof<span class="period">.</span><small>FIELD NOTES / v1.0</small></span></a>
+  <div class="nav-block"><div class="nav-label">WORKSPACE</div><nav aria-label="Workspace" id="nav"></nav></div>
+  <div class="sidebar-bottom"><div class="privacy"><span class="privacy-icon">◉</span><div><strong>Private by default</strong><p>All records stay on this device.</p></div></div><div class="sidebar-foot"><span>EVENTPROOF</span><span>LOCAL V1</span></div></div>
+ </aside>
+ <div class="page">
+  <header class="topbar">
+   <div class="crumb"><button type="button" class="icon-button mobile-menu" id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="sidebar">☰</button><span>WORKSPACE</span><b>/</b><span id="crumb">Evidence</span></div>
+   <div class="topright"><span id="online" class="online" aria-live="polite"><i></i> Local workspace</span><button type="button" class="btn secondary small" data-action="install" id="install" hidden>Install app</button><button type="button" class="btn secondary small" data-action="new">＋ <span>New event</span></button></div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="footer"><span>EventProof / Local-first organizer toolkit.</span><span>Records are organizer-entered, not independently verified.</span></footer>
+ </div>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div role="status" aria-live="polite" class="toast" id="toast" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
