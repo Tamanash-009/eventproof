@@ -8,11 +8,25 @@
 
 **[Open the live demo →](https://eventproof-phi.vercel.app/)** · No account required.
 
+## App preview
+
+![EventProof evidence ledger on desktop showing the synthetic demo](docs/preview-desktop.png)
+
+*Actual application screenshot with fictional demonstration data.*
+
+## Who it is for and why it matters
+
+| Audience | Problem | What they can do |
+| --- | --- | --- |
+| Campus technical communities and student club leads | Post-event reports require scattered attendance and evidence records | Document counts and evidence categories without importing attendee names. |
+| Meetup and workshop organizers | Missing proof or uncertain media consent can undermine a report | Mark evidence missing or withheld; review what the export excludes. |
+| Community program reviewers | A narrative report may omit counting method and evidence status | Receive a portable report with explicit provenance fields and unresolved gaps. |
+
+**Why use it alongside registration tools?** EventProof focuses on post-event documentation, not ticketing or attendance collection. Its source fields, consent gate and report projection encourage an organizer to explain what was recorded, what was withheld and why.
+
 ## Product overview
 
 Organizing an event and proving its outcomes are different jobs. EventProof helps an organizer collect aggregate attendance and evidence references, explicitly mark missing or withheld evidence, and generate a transparent post-event report without importing a personal attendee roster.
-
-![EventProof evidence ledger on desktop showing the synthetic demo](docs/preview-desktop.png)
 
 ### Why build this?
 
