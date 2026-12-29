@@ -1,0 +1,88 @@
+<svg role="img" aria-label="EventProof architecture" width="449pt" height="497pt"
+ viewBox="0.00 0.00 449.40 497.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 472.2)">
+<title>architecture</title>
+<polygon fill="#f7f8fa" stroke="transparent" points="-25.2,25.2 -25.2,-472.2 424.2,-472.2 424.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="146.5" y="-426.2" font-family="DejaVu Sans" font-size="21.00" fill="#1c2532">EventProof &#160;/ &#160;Architecture</text>
+<!-- UI&#45;&gt;M -->
+<g id="edge1" class="edge">
+<title>UI&#45;&gt;M</title>
+<path fill="none" stroke="#244f48" stroke-width="1.65" d="M185.5,-297.7C185.5,-289.39 185.5,-279.28 185.5,-270.14"/>
+<polygon fill="#244f48" stroke="#244f48" stroke-width="1.65" points="188.23,-269.9 185.5,-262.1 182.77,-269.9 188.23,-269.9"/>
+</g>
+<!-- M&#45;&gt;V -->
+<g id="edge2" class="edge">
+<title>M&#45;&gt;V</title>
+<path fill="none" stroke="#244f48" stroke-width="1.65" d="M185.5,-225.98C185.5,-217.68 185.5,-207.44 185.5,-197.88"/>
+<polygon fill="#244f48" stroke="#244f48" stroke-width="1.65" points="188.23,-197.88 185.5,-190.08 182.77,-197.88 188.23,-197.88"/>
+</g>
+<!-- V&#45;&gt;S -->
+<g id="edge3" class="edge">
+<title>V&#45;&gt;S</title>
+<path fill="none" stroke="#244f48" stroke-width="1.65" d="M154.56,-143.9C140.84,-134.1 124.74,-122.6 111.06,-112.83"/>
+<polygon fill="#244f48" stroke="#244f48" stroke-width="1.65" points="112.49,-110.5 104.56,-108.18 109.32,-114.94 112.49,-110.5"/>
+</g>
+<!-- V&#45;&gt;R -->
+<g id="edge4" class="edge">
+<title>V&#45;&gt;R</title>
+<path fill="none" stroke="#244f48" stroke-width="1.65" d="M216.44,-143.9C230.16,-134.1 246.26,-122.6 259.94,-112.83"/>
+<polygon fill="#244f48" stroke="#244f48" stroke-width="1.65" points="261.68,-114.94 266.44,-108.18 258.51,-110.5 261.68,-114.94"/>
+</g>
+<!-- R&#45;&gt;D -->
+<g id="edge5" class="edge">
+<title>R&#45;&gt;D</title>
+<path fill="none" stroke="#244f48" stroke-width="1.65" d="M290.5,-71.7C290.5,-63.39 290.5,-53.28 290.5,-44.14"/>
+<polygon fill="#244f48" stroke="#244f48" stroke-width="1.65" points="293.23,-43.9 290.5,-36.1 287.77,-43.9 293.23,-43.9"/>
+</g>
+<!-- W&#45;&gt;UI -->
+<g id="edge6" class="edge">
+<title>W&#45;&gt;UI</title>
+<path fill="none" stroke="#244f48" stroke-width="1.65" d="M185.5,-369.9C185.5,-361.17 185.5,-351.09 185.5,-342.08"/>
+<polygon fill="#244f48" stroke="#244f48" stroke-width="1.65" points="188.23,-341.98 185.5,-334.18 182.77,-341.98 188.23,-341.98"/>
+</g>
+<!-- UI -->
+<g id="node1" class="node">
+<title>UI</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M252,-334C252,-334 119,-334 119,-334 113,-334 107,-328 107,-322 107,-322 107,-310 107,-310 107,-304 113,-298 119,-298 119,-298 252,-298 252,-298 258,-298 264,-304 264,-310 264,-310 264,-322 264,-322 264,-328 258,-334 252,-334"/>
+<text text-anchor="middle" x="185.5" y="-312.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Organizer workbench</text>
+</g>
+<!-- M -->
+<g id="node2" class="node">
+<title>M</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M267.5,-262C267.5,-262 103.5,-262 103.5,-262 97.5,-262 91.5,-256 91.5,-250 91.5,-250 91.5,-238 91.5,-238 91.5,-232 97.5,-226 103.5,-226 103.5,-226 267.5,-226 267.5,-226 273.5,-226 279.5,-232 279.5,-238 279.5,-238 279.5,-250 279.5,-250 279.5,-256 273.5,-262 267.5,-262"/>
+<text text-anchor="middle" x="185.5" y="-240.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Deterministic domain logic</text>
+</g>
+<!-- V -->
+<g id="node3" class="node">
+<title>V</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M279,-190C279,-190 92,-190 92,-190 86,-190 80,-184 80,-178 80,-178 80,-156 80,-156 80,-150 86,-144 92,-144 92,-144 279,-144 279,-144 285,-144 291,-150 291,-156 291,-156 291,-178 291,-178 291,-184 285,-190 279,-190"/>
+<text text-anchor="middle" x="185.5" y="-170.4" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Validate provenance, counts &amp;</text>
+<text text-anchor="middle" x="185.5" y="-157.4" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">consent</text>
+</g>
+<!-- S -->
+<g id="node4" class="node">
+<title>S</title>
+<path fill="#e8f0f2" stroke="#244f48" stroke-width="1.35" d="M149,-108C149,-108 12,-108 12,-108 6,-108 0,-102 0,-96 0,-96 0,-84 0,-84 0,-78 6,-72 12,-72 12,-72 149,-72 149,-72 155,-72 161,-78 161,-84 161,-84 161,-96 161,-96 161,-102 155,-108 149,-108"/>
+<text text-anchor="middle" x="80.5" y="-86.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Local browser storage</text>
+</g>
+<!-- R -->
+<g id="node5" class="node">
+<title>R</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M378,-108C378,-108 203,-108 203,-108 197,-108 191,-102 191,-96 191,-96 191,-84 191,-84 191,-78 197,-72 203,-72 203,-72 378,-72 378,-72 384,-72 390,-78 390,-84 390,-84 390,-96 390,-96 390,-102 384,-108 378,-108"/>
+<text text-anchor="middle" x="290.5" y="-86.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Report projection / redaction</text>
+</g>
+<!-- D -->
+<g id="node6" class="node">
+<title>D</title>
+<path fill="#ffffff" stroke="#b8c6d1" stroke-width="1.35" d="M387,-36C387,-36 194,-36 194,-36 188,-36 182,-30 182,-24 182,-24 182,-12 182,-12 182,-6 188,0 194,0 194,0 387,0 387,0 393,0 399,-6 399,-12 399,-12 399,-24 399,-24 399,-30 393,-36 387,-36"/>
+<text text-anchor="middle" x="290.5" y="-14.9" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Markdown · CSV · browser print</text>
+</g>
+<!-- W -->
+<g id="node7" class="node">
+<title>W</title>
+<path fill="#e8f0f2" stroke="#244f48" stroke-width="1.35" d="M270.5,-416C270.5,-416 100.5,-416 100.5,-416 94.5,-416 88.5,-410 88.5,-404 88.5,-404 88.5,-382 88.5,-382 88.5,-376 94.5,-370 100.5,-370 100.5,-370 270.5,-370 270.5,-370 276.5,-370 282.5,-376 282.5,-382 282.5,-382 282.5,-404 282.5,-404 282.5,-410 276.5,-416 270.5,-416"/>
+<text text-anchor="middle" x="185.5" y="-396.4" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">Service worker + static app</text>
+<text text-anchor="middle" x="185.5" y="-383.4" font-family="DejaVu Sans" font-size="12.00" fill="#1c2532">shell</text>
+</g>
+</g>
+</svg>
