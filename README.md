@@ -77,6 +77,8 @@ The complete static build is in `dist/`. Host it at the root of an HTTPS origin.
 
 ## Architecture
 
+![EventProof architecture: organizer workbench validates provenance, counts and consent, stores state locally, and projects redacted reports for local export](docs/architecture.svg)
+
 ```mermaid
 flowchart LR
   UI["Organizer workbench"] --> M["Deterministic domain logic"]
